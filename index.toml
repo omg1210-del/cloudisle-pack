@@ -1,0 +1,55 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/village-1.0.12.jar"
+hash = "55ed6b965461a7e51a96e3ae4a4a96d72cbcc6a16b1a442c485ce6f161603a7c"
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "fec7134ad6993f562f5108b57bc6c84ea03a13617689d1658ee29f2f80aa0143"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "f2a67494690e1c6e972573ffd39fc38b086fb5c1f068585918eac68d9e975956"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "20898aa1a3d4168172f6887cde6c309471d887785e18f38d69fd59a45d89a670"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "a04cb1a03ea4dae302f80fc2cfcc2e4d63a3bf54ef8cbbd16a8ecd8fb2215e61"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "c793ac832e77dec0944db9af3364552fd1d82999f0b57e8d9d7b61af66f46a11"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "232482e0a18f1fbd8f8c434e16c26c791bcc542a48fb0243b791e0dd4f2acbdc"
+metafile = true
+
+[[files]]
+file = "shaderpacks/makeup-ultra-fast-shaders.pw.toml"
+hash = "f580d560d1a23e5ff445d533b0dbb422d91ab883827ff2038e7ada1a3615061e"
+metafile = true
+
+[[files]]
+file = "mods/koreanify.pw.toml"
+hash = "d83cd76fa4ff664b113bd6b09b27d1b4dce5e23586a02a1b82ffa088cebaa6db"
+metafile = true
+
+[[files]]
+file = "mods/talkingheads.pw.toml"
+hash = "26784fb1ecc221eb065c5f6ca9fc341bbff8b6c7571e7575967d19a06b07eed7"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "adba473ccf30026cdeba49a82f01a763d88e8c15e62bbd95daaf8e497418ca34"
+metafile = true
