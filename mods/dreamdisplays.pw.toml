@@ -1,0 +1,8 @@
+name = "dreamdisplays"
+filename = "dreamdisplays-fabric-26.2-1.10.13.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/4IIKQyBu/versions/f8N8NbfO/dreamdisplays-fabric-26.2-1.10.13.jar"
+hash-format = "sha1"
+hash = "872c533d59eb7b650082acfb1e3aefa3e82ca59b"

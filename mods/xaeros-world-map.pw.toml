@@ -1,0 +1,8 @@
+name = "xaeros-world-map"
+filename = "xaeroworldmap-fabric-26.2-1.47.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/NcUtCpym/versions/o0qOn8Bp/xaeroworldmap-fabric-26.2-1.47.3.jar"
+hash-format = "sha1"
+hash = "1e89e42b7d6e416b500bc4269cccf31496040d2b"
