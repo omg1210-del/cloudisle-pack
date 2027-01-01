@@ -1,0 +1,13 @@
+name = "구름섬 마을"
+author = "구름섬 마을"
+version = "1.0.48"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "43cc753f82fe1a719f7a11dd72a843499c01888901b367db08eefd211bc46839"
+
+[versions]
+minecraft = "26.2"
+fabric = "0.20.1"

@@ -1,0 +1,8 @@
+name = "talkingheads"
+filename = "talking-heads-1.1.4+26.2+fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Os35nfkh/versions/cSZGeb5a/talking-heads-1.1.4%2B26.2%2Bfabric.jar"
+hash-format = "sha1"
+hash = "c705aa8c2471b71c8b3554efdfc711b521107424"
